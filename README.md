@@ -6,14 +6,11 @@
 - ⚡ Fun fact: I am a software developer purely because I have interest in it.
 
 <br/>
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ASHISHTOMER0817
-&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="iamaloksy" /></p>
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ASHISHTOMER0817&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="iamaloksy" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ASHISHTOMER0817
-&show_icons=true&locale=en&theme=tokyonight" alt="iamaloksy" /></p>
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ASHISHTOMER0817&show_icons=true&locale=en&theme=tokyonight" alt="iamaloksy" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ASHISHTOMER0817
-&theme=tokyonight" alt="iamaloksy" /></p>
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ASHISHTOMER0817&theme=tokyonight" alt="iamaloksy" /></p>
 
 <br>
 
